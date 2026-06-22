@@ -1,0 +1,6 @@
+{
+  "name": "CompliAI",
+  "description": "AI Compliance Copilot for small businesses to track regulations, run risk scans, and chat with an AI advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
